@@ -294,7 +294,8 @@
   var room = null, players = [], unsubs = [], lastRound = 0;
   var writing = false, dirty = false, lastWrite = 0, scoreDirty = false;
 
-  claude.use('db').then(function (d) { db = d; dbReady = true; if (!d) setMsg('Online rooms are unavailable here. Solo mode still works.'); }, function () { dbReady = true; db = null; setMsg('Online rooms are unavailable here. Solo mode still works.'); });
+  dbReady = true;
+db = null;then(function (d) { db = d; dbReady = true; if (!d) setMsg('Online rooms are unavailable here. Solo mode still works.'); }, function () { dbReady = true; db = null; setMsg('Online rooms are unavailable here. Solo mode still works.'); });
 
   function setMsg(t) { $('msg').textContent = t || ''; }
   function makeCode() {
