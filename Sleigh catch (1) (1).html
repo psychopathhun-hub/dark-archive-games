@@ -295,8 +295,7 @@
   var writing = false, dirty = false, lastWrite = 0, scoreDirty = false;
 
   dbReady = true;
-db = null;then(function (d) { db = d; dbReady = true; if (!d) setMsg('Online rooms are unavailable here. Solo mode still works.'); }, function () { dbReady = true; db = null; setMsg('Online rooms are unavailable here. Solo mode still works.'); });
-
+db = null;
   function setMsg(t) { $('msg').textContent = t || ''; }
   function makeCode() {
     var A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', s = '';
